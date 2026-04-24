@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<base target="_blank">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Restaurante</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#especialidades" class="nav-link">Especialidades</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#reservas" class="nav-link">Reservas</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-subtitle reveal-up">Bienvenido a</p>
+            <h1 class="hero-title reveal-up">Restaurante</h1>
+            <p class="hero-tagline reveal-up">Donde la luz se convierte en sabor</p>
+            <div class="hero-divider reveal-up"></div>
+            <p class="hero-desc reveal-up">Experiencia gastronómica de alta cocina con ingredientes locales<br>y técnicas de vanguardia en el corazón de la ciudad.</p>
+            <div class="hero-buttons reveal-up">
+                <a href="#reservas" class="btn btn-primary">Reservar Mesa</a>
+                <a href="#menu" class="btn btn-outline">Ver Menú</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Desplázate</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-img about-img-1 reveal-left">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=800&fit=crop" alt="Interior del restaurante">
+                    </div>
+                    <div class="about-img about-img-2 reveal-right">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500&h=600&fit=crop" alt="Chef preparando plato">
+                    </div>
+                    <div class="about-badge reveal-scale">
+                        <span class="badge-number">5</span>
+                        <span class="badge-text">Años de<br>Excelencia</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-label reveal-up">Nuestra Historia</span>
+                    <h2 class="section-title reveal-up">Un Legado de<br><em>Sabor y Pasión</em></h2>
+                    <p class="about-text reveal-up">
+                        Fundada con mucho sacrificio. Este restaurate con la mano del cheft ···· tenemos muchos tipos de plato como comida francesa clasica comida rapida etc...
+                    </p>
+                    <p class="about-text reveal-up">
+                        Nuestro compromiso con la sostenibilidad nos lleva a trabajar directamente con productores locales, asegurando frescura excepcional y apoyando a nuestra comunidad. El resultado es una experiencia culinaria que trasciende lo ordinario.
+                    </p>
+                    <div class="about-stats reveal-up">
+                        <div class="stat">
+                            <span class="stat-number" data-target="47">0</span>
+                            <span class="stat-label">Platos Únicos</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="12">0</span>
+                            <span class="stat-label">Chefs Estrella</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="0">0</span>
+                            <span class="stat-label">Estrellas Michelin</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">Nuestra Carta</span>
+                <h2 class="section-title reveal-up">Menú <em>Exquisito</em></h2>
+                <p class="section-desc reveal-up">Descubre una selección cuidadosamente curada de nuestras creaciones más emblemáticas</p>
+            </div>
+
+            <div class="menu-tabs reveal-up">
+                <button class="menu-tab active" data-category="entradas">Entradas</button>
+                <button class="menu-tab" data-category="principales">Principales</button>
+                <button class="menu-tab" data-category="postres">Postres</button>
+                <button class="menu-tab" data-category="vinos">Vinos</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <!-- Entradas -->
+                <div class="menu-category active" data-category="entradas">
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=300&h=300&fit=crop" alt="Tartar de Atún">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Tartar de Atún Rojo</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Atún de almadraba, aguacate, sésamo tostado, emulsión de wasabi y caviar de limón</p>
+                            <span class="menu-item-tag">Chef's Choice</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?w=300&h=300&fit=crop" alt="Foie Gras">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Macarrones</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Macarrones, brioche tostada, reducción de oporto y flor de sal</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=300&h=300&fit=crop" alt="Carpaccio">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Pollo</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Pollito de buen calidad a la brosther.</p>
+                            <span class="menu-item-tag">Nuevo</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1551248429-40975aa4de74?w=300&h=300&fit=crop" alt="Burrata">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Plato simple</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Tomates heirloom, pesto de albahaca, piñones tostados y aceite de oliva arbequina</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Principales -->
+                <div class="menu-category" data-category="principales">
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=300&h=300&fit=crop" alt="Filete Mignon">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Filete Mignon Rossini</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>200g de solomillo, foie gras sellado, salsa Perigord y puré de patata trufado</p>
+                            <span class="menu-item-tag">Signature</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=300&h=300&fit=crop" alt="Langosta">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Sopa de esparragos</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Salsa americana clásica, espárragos verdes y risotto de azafrán</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=300&h=300&fit=crop" alt="Salmón">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Salmón Salvaje Glaseado</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Miso dulce, pak choi salteado, jengibre confitado y reducción de soja</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=300&h=300&fit=crop" alt="Rack de Cordero">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Rack de Cordero</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Corte francés, costra de hierbas provenzales, ratatouille y jus de veau</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postres -->
+                <div class="menu-category" data-category="postres">
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?w=300&h=300&fit=crop" alt="Soufflé">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Soufflé al Chocolate</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Valrhona 70%, corazón líquido, helado de vainilla de Madagascar</p>
+                            <span class="menu-item-tag">Clásico</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=300&fit=crop" alt="Tarta">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Tarta Tatin Reinterpretada</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Manzana caramelizada, hojaldre crujiente, crema de calvados</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=300&fit=crop" alt="Crème Brûlée">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Crème Brûlée de Lavanda</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Flores de lavanda provenzal, caramelo crocante, frutos rojos</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=300&h=300&fit=crop" alt="Macarons">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Selección de Macarons</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Pistacho, frambuesa, café, limón y chocolate — 5 piezas de autor</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vinos -->
+                <div class="menu-category" data-category="vinos">
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=300&h=300&fit=crop" alt="Vino Tinto">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Chateau Margaux 2015</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Bordeaux, Francia. Notas de cassis, violeta y roble francés. Cuerpo elegante.</p>
+                            <span class="menu-item-tag">Premium</span>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=300&h=300&fit=crop" alt="Vino Blanco">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Montrachet Grand Cru</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Borgoña, Francia. Chardonnay mineral con mantequilla y avellana tostada.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1474722883778-792e7990302f?w=300&h=300&fit=crop" alt="Champagne">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Dom Pérignon 2012</h3>
+                                <span class="menu-item-price">$$$$</span>
+                            </div>
+                            <p>Champagne, Francia. Complejidad excepcional, burbuja fina y persistente.</p>
+                        </div>
+                    </div>
+                    <div class="menu-item reveal-up">
+                        <div class="menu-item-img">
+                            <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=300&h=300&fit=crop" alt="Vino Español">
+                        </div>
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h3>Vega Sicilia Único 2011</h3>
+                                <span class="menu-item-price">$$$</span>
+                            </div>
+                            <p>Ribera del Duero, España. Tinto de guarda, taninos sedosos, fruta madura.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="especialidades">
+        <div class="specialties-bg">
+            <div class="specialties-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="specialties-content">
+                <span class="section-label light reveal-up">Especialidades del Chef</span>
+                <h2 class="section-title light reveal-up">Menú de <em>Degustación</em></h2>
+                <p class="specialties-desc reveal-up">Un viaje sensorial de 7 tiempos diseñado por el Chef ......, donde cada plato es una obra de arte comestible.</p>
+
+                <div class="specialties-grid">
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">01</div>
+                        <h3>Amuse-Bouche</h3>
+                        <p>Espuma de parmesano con caviar de trufa negra</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">02</div>
+                        <h3>Crudo</h3>
+                        <p>Vieira Hokkaido con yuzu y jalapeño</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">03</div>
+                        <h3>Sopa</h3>
+                        <p>Consomé de rabo de toro con ravioli de foie</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">04</div>
+                        <h3>Pescado</h3>
+                        <p>Rodaballo salvaje con salsa de champagne</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">05</div>
+                        <h3>Carne</h3>
+                        <p>Pichón asado con frutos del bosque</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">06</div>
+                        <h3>Queso</h3>
+                        <p>Selección de quesos artesanales con miel</p>
+                    </div>
+                    <div class="specialty-card reveal-up">
+                        <div class="specialty-number">07</div>
+                        <h3>Postre</h3>
+                        <p>"El Jardín" — chocolate, frambuesa, menta</p>
+                    </div>
+                </div>
+
+                <div class="specialties-price reveal-up">
+                    <span class="price-label">Menú Degustación Completo</span>
+                    <span class="price-value">$$$$ <small>por persona</small></span>
+                    <span class="price-note">Maridaje premium disponible $$$</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">Ambiente</span>
+                <h2 class="section-title reveal-up">Nuestra <em>Galería</em></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-large reveal-up">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" alt="Sala principal">
+                    <div class="gallery-overlay">
+                        <span>Sala Principal</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3c47e2ce2?w=400&h=400&fit=crop" alt="Barra">
+                    <div class="gallery-overlay">
+                        <span>Barra de Coctelería</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&h=400&fit=crop" alt="Cocina">
+                    <div class="gallery-overlay">
+                        <span>Cocina Abierta</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-up">
+                    <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=400&h=400&fit=crop" alt="Terraza">
+                    <div class="gallery-overlay">
+                        <span>Terraza Privada</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-item-wide reveal-up">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&h=400&fit=crop" alt="Chef">
+                    <div class="gallery-overlay">
+                        <span>Chef </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label reveal-up">Testimonios</span>
+                <h2 class="section-title reveal-up">Lo que dicen <em>nuestros clientes</em></h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Una experiencia absolutamente transcendental. Cada bocado fue una revelación. El servicio es impecable y la atención al detalle es incomparable."</p>
+                        <div class="testimonial-author">
+                            <img src="">
+                            <div>
+                                <h4>Elena Vásquez</h4>
+                                <span>Critica Gastronómica, El País</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Restaurante redefine lo que significa alta cocina. El menú de degustación es un viaje que todos los amantes de la gastronomía deben experimentar al menos una vez."</p>
+                        <div class="testimonial-author">
+                            <img src="">
+                            <div>
+                                <h4>Carlos.....</h4>
+                                <span>Chef Ejecutivo, Restaurante Noma</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Celebramos nuestro aniversario aquí y fue mágico. Desde el ambiente íntimo hasta el soufflé de chocolate, todo fue perfecto. Volveremos sin duda."</p>
+                        <div class="testimonial-author">
+                            <img src="">
+                            <div>
+                                <h4>Sofía y Marco Laurent</h4>
+                                <span>Clientes desde 2019</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-nav">
+                    <button class="testimonial-btn prev" id="prevBtn">←</button>
+                    <div class="testimonials-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="testimonial-btn next" id="nextBtn">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="reservations" id="reservas">
+        <div class="container">
+            <div class="reservations-grid">
+                <div class="reservations-info">
+                    <span class="section-label reveal-up">Reservas</span>
+                    <h2 class="section-title reveal-up">Reserva tu<br><em>Experiencia</em></h2>
+                    <p class="reservations-desc reveal-up">Asegura tu mesa y déjanos crear una velada inolvidable. Para grupos mayores a 8 personas o eventos privados, contáctanos directamente.</p>
+
+                    <div class="reservations-details reveal-up">
+                        <div class="detail-item">
+                            <span class="detail-icon">📍</span>
+                            <div>
+                                <h4>Ubicación</h4>
+                                <p>Calle.....</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">📞</span>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p>313.....</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">🕐</span>
+                            <div>
+                                <h4>Horario</h4>
+                                <p>Mar — Sáb: 13:00 — 15:30 | 20:00 — 23:30</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reservations-form-wrapper reveal-up">
+                    <form class="reservations-form" id="reservationForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nombre">Nombre</label>
+                                <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label for="apellido">Apellido</label>
+                                <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" required placeholder="313...">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fecha">Fecha</label>
+                                <input type="date" id="fecha" name="fecha" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="hora">Hora</label>
+                                <select id="hora" name="hora" required>
+                                    <option value="">Selecciona hora</option>
+                                    <option value="13:00">13:00</option>
+                                    <option value="13:30">13:30</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="14:30">14:30</option>
+                                    <option value="20:00">20:00</option>
+                                    <option value="20:30">20:30</option>
+                                    <option value="21:00">21:00</option>
+                                    <option value="21:30">21:30</option>
+                                    <option value="22:00">22:00</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="personas">Personas</label>
+                                <select id="personas" name="personas" required>
+                                    <option value="">Nº de personas</option>
+                                    <option value="1">1 persona</option>
+                                    <option value="2">2 personas</option>
+                                    <option value="3">3 personas</option>
+                                    <option value="4">4 personas</option>
+                                    <option value="5">5 personas</option>
+                                    <option value="6">6 personas</option>
+                                    <option value="7">7 personas</option>
+                                    <option value="8">8 personas</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="ocasion">Ocasión</label>
+                                <select id="ocasion" name="ocasion">
+                                    <option value="">Selecciona ocasión</option>
+                                    <option value="aniversario">Aniversario</option>
+                                    <option value="cumpleanos">Cumpleaños</option>
+                                    <option value="negocios">Negocios</option>
+                                    <option value="romantica">Cena Romántica</option>
+                                    <option value="otra">Otra</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full">
+                            <label for="notas">Notas Especiales</label>
+                            <textarea id="notas" name="notas" rows="3" placeholder="Alergias, preferencias dietéticas, ocasiones especiales..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Confirmar Reserva</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Restaurante</span>
+                    </a>
+                    <p>Donde la luz se convierte en sabor. Alta cocina con alma y pasión desde 2026.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Facebook">FB</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#reservas">Reservas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Servicio</a></li>
+                        <li><a href="#">Política de Cookies</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Recibe nuestras novedades y ofertas exclusivas.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Tu email" required>
+                        <button type="submit">→</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Restaurante andres....</p>
+                <p>Lo mas rico de la region </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="modal-icon">✦</div>
+            <h3>¡Reserva Confirmada!</h3>
+            <p>Tu mesa ha sido reservada con éxito. Hemos enviado un correo de confirmación con los detalles.</p>
+            <p class="modal-detail">Te esperamos en Lumière.</p>
+            <button class="btn btn-primary" id="closeModal">Cerrar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
